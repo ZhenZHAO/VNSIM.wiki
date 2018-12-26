@@ -1,6 +1,6 @@
 - [Home](https://github.com/ZhenZHAO/VNSIM/wiki)
 - [Get Start](https://github.com/ZhenZHAO/VNSIM/wiki/Get-Start)
-    - [Installation]()
-    - [Initial Test]()
+    - [Installation](https://github.com/ZhenZHAO/VNSIM/wiki/Installation)
+    - [Initial Test](https://github.com/ZhenZHAO/VNSIM/wiki/Initial-test)
 - [User Guide](https://github.com/ZhenZHAO/VNSIM/wiki/User-Guide)
     - [(u,v) Plot](https://github.com/ZhenZHAO/VNSIM/wiki/(u,v)-plots)
