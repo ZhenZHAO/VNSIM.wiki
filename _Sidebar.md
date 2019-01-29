@@ -1,7 +1,7 @@
 - [Home](https://github.com/ZhenZHAO/VNSIM/wiki)
 - [Get Start](https://github.com/ZhenZHAO/VNSIM/wiki/Get-Start)
     - [Installation](https://github.com/ZhenZHAO/VNSIM/wiki/Installation)
-    - [Initial Test](https://github.com/ZhenZHAO/VNSIM/wiki/Initial-test)
+    - [Simple example](https://github.com/ZhenZHAO/VNSIM/wiki/simple-exp)
 - [User Guide](https://github.com/ZhenZHAO/VNSIM/wiki/User-Guide)
     - [(u,v) Plots](https://github.com/ZhenZHAO/VNSIM/wiki/(u,v)-plots)
     - [(u,v) Advanced](https://github.com/ZhenZHAO/VNSIM/wiki/(u,v)-advance)
@@ -11,3 +11,4 @@
     - [Survey Pipeline](https://github.com/ZhenZHAO/VNSIM/wiki/Survey-all)
     - [Database](https://github.com/ZhenZHAO/VNSIM/wiki/Database)
     - [GUI](https://github.com/ZhenZHAO/VNSIM/wiki/GUI)
+
